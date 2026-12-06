@@ -3,7 +3,7 @@ title: "SoimonBoard"
 github: "https://github.com/supersoimon/big-keyboard"
 description: "A RP2040-based devboard in a Pico form factor"
 created_at: "2026-12-03"
-total_time: "19h 30min"
+total_time: "19.5h"
 ---
 
 ## December 3rd, 2026: <journal Routed PCB and Designed Schematic!>
@@ -17,7 +17,7 @@ It's designed in a Pico form factor with the same pinout as a Pi Pico, and has a
 <img width="131" height="303" alt="Screenshot 2026-12-03 192011" src="https://github.com/user-attachments/assets/95a800dc-c852-461f-9e5f-2414f1794dde" />
 <img width="146" height="314" alt="Screenshot 2026-12-03 192006" src="https://github.com/user-attachments/assets/e509b1d5-68f5-4c4a-b968-4835706cb685" />
 
-**Total time spent: 12h 30min**
+**Total time spent: 12.5h**
 
 ## December 4th, 2026: <journal Re-Finished PCB Routing, BOM, and CPL!>
 
@@ -37,5 +37,5 @@ The project is now ready for shipping, so I hope it gets approved!>
 <img width="1366" height="747" alt="image" src="https://github.com/user-attachments/assets/9e474e27-8e93-4c62-be6f-18e418bfcf62" />
 
 
-**Total time spent: 5h**
+**Total time spent: 2.5h**
 
