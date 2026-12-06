@@ -13,9 +13,10 @@ total_time: "2h"
 It was fairly simple (but time consuming), but reading the RP2040 designing docs was a lot of new info, and took a fair bit of time.
 It's designed in a Pico form factor with the same pinout as a Pi Pico, and has a 4-hole debug apparatus with SWCLK, SWDIO, 3.3V, and GND.>
 
-<at ![alt text](image-2.png)
-    ![alt text](image-1.png)
-    ![alt text](image.png)>
+<at 
+<img width="683" height="323" alt="Screenshot 2026-12-03 192021" src="https://github.com/user-attachments/assets/d1322bbe-3236-45e5-8628-874495498b45" />
+<img width="131" height="303" alt="Screenshot 2026-12-03 192011" src="https://github.com/user-attachments/assets/95a800dc-c852-461f-9e5f-2414f1794dde" />
+<img width="146" height="314" alt="Screenshot 2026-12-03 192006" src="https://github.com/user-attachments/assets/e509b1d5-68f5-4c4a-b968-4835706cb685" />>
 
 **Total time spent: 12h 30min**
 
@@ -24,7 +25,8 @@ It's designed in a Pico form factor with the same pinout as a Pi Pico, and has a
 
 <the Finished rerouting the PCB, after I realized some of my capacitors and resistors were too small to be a "basic" JLCPCB part (0201). Also finished and checked the BOM, and CPL and viewed it all in JLCPCB Assembly Viewer.>
 
-<at ![](image-3.png) >
+<at <img width="683" height="374" alt="Screenshot 2026-12-05 205527" src="https://github.com/user-attachments/assets/6478b9eb-eed4-41bc-b4e7-0c549c023547" />
+>
 
 **Total time spent: 5h**
 
