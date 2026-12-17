@@ -6,17 +6,23 @@ created_at: "2026-12-03"
 total_time: "19h 30m"
 ---
 
-# December 3, 2026: Routed PCB and Designed Schematic
+# December 3, 2026: Started designing Schematic
 <!-- fabricate:entry 4600 -->
-
-Finished the PCB routing and schematic design!
-It was fairly simple (but time consuming), but reading the RP2040 designing docs was a lot of new info, and took a fair bit of time. 
-It's designed in a Pico form factor with the same pinout as a Pi Pico, and has a 4-hole debug apparatus with SWCLK, SWDIO, 3.3V, and GND.
-![](https://fabricate.hackclub-assets.com/15f12c641db6acc202595e3bc74f5daca951b245a8f2056ac1837027fc12bfa7/image-png/Screenshot%202026-12-03%20192006.png)
+Started the schematic design!
+This was fairly simple, but very time consuming. Reading the Designing with a RP2040 docs took a while, almost 3 hours before I understood how everything worked. After that, it was pretty smooth sailing, just adding all the components and wiring them together. When designing the schematic, I tried to stick to the RP2040 pinout, so that it can be compatible in those designs.
 ![](https://fabricate.hackclub-assets.com/abe8fdedc6e9bd3f0f1616f97b4333039923093613057597f903c91e827110ef/image-png/Screenshot%202026-12-03%20192021.png)
+
+**Total time spent: 7h**
+
+# December 3, 2026: Routed PCB
+<!-- fabricate:entry 4601 -->
+
+Finished the PCB routing!
+It's designed in a Pico form factor with the same pinout as a Pi Pico, and has a 4-hole debug apparatus with SWCLK, SWDIO, 3.3V, and GND. Routing the PCB has several issues, specifically with the via sizing, ground planes, and alignment of my USB-C receptacle, which ate up a lot of time. I had to figure out the via sizing so it didn't incur extra JLCPCB charges, and my USB-C receptacle didn't fit between my mounting holes, so I had to figure out ways to remove holes, and find a smaller receptacle.
+![](https://fabricate.hackclub-assets.com/15f12c641db6acc202595e3bc74f5daca951b245a8f2056ac1837027fc12bfa7/image-png/Screenshot%202026-12-03%20192006.png)
 ![](https://fabricate.hackclub-assets.com/84681b5bd40eac1a9a05cd3a08c8145eab26a4ab6943f7d83e6131840a51915b/image-png/Screenshot%202026-12-03%20192011.png)
 
-**Total time spent: 12h 30m**
+**Total time spent: 5h 30m**
 
 # December 5, 2026: Re-Finished PCB Routing, BOM, and CPL
 <!-- fabricate:entry 4801 -->
