@@ -8,14 +8,15 @@ total_time: "19h 30m"
 
 # December 3, 2026: Started designing Schematic
 <!-- fabricate:entry 4600 -->
+
 Started the schematic design!
 This was fairly simple, but very time consuming. Reading the Designing with a RP2040 docs took a while, almost 3 hours before I understood how everything worked. After that, it was pretty smooth sailing, just adding all the components and wiring them together. When designing the schematic, I tried to stick to the RP2040 pinout, so that it can be compatible in those designs.
 ![](https://fabricate.hackclub-assets.com/abe8fdedc6e9bd3f0f1616f97b4333039923093613057597f903c91e827110ef/image-png/Screenshot%202026-12-03%20192021.png)
 
 **Total time spent: 7h**
 
-# December 3, 2026: Routed PCB
-<!-- fabricate:entry 4601 -->
+# December 3, 2026 (entry 2): Routed PCB
+<!-- fabricate:entry 6697 -->
 
 Finished the PCB routing!
 It's designed in a Pico form factor with the same pinout as a Pi Pico, and has a 4-hole debug apparatus with SWCLK, SWDIO, 3.3V, and GND. Routing the PCB has several issues, specifically with the via sizing, ground planes, and alignment of my USB-C receptacle, which ate up a lot of time. I had to figure out the via sizing so it didn't incur extra JLCPCB charges, and my USB-C receptacle didn't fit between my mounting holes, so I had to figure out ways to remove holes, and find a smaller receptacle.
@@ -28,6 +29,8 @@ It's designed in a Pico form factor with the same pinout as a Pi Pico, and has a
 <!-- fabricate:entry 4801 -->
 
 Finished rerouting the PCB, after I realized some of my capacitors and resistors were too small to be a "basic" JLCPCB part (0201). Also finished and checked the BOM, and CPL and viewed it all in JLCPCB Assembly Viewer.
+
+I didn't properly calculate impedance for the USB-C, so my tracks had to be longer than expected, which displaced other components. Thus, I had to delete most of my wires (on the top half of the PCB), make space for the wider wires, and then rewire everything.
 ![](https://fabricate.hackclub-assets.com/3b38101a928440b4411c4ed896169779845a564e8f3585c05777808b92d82d6e/image-png/image.png)
 
 **Total time spent: 5h**
