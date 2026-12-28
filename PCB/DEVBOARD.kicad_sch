@@ -7680,7 +7680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS62162DSGR:SON50P200X200X80-9N"
+		(property "Footprint" "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
 			(at 5.08 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -8855,7 +8855,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm"
+		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
 			(at -31.75 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8888,7 +8888,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C2441427"
+		(property "JLCPCB Part #" "C97521"
 			(at -31.75 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10804,7 +10804,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 86.36 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -10837,7 +10837,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C22369246"
+		(property "JLCPCB Part #" "C25190"
 			(at 86.36 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -14098,7 +14098,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 86.36 43.688 90)
 			(hide yes)
 			(show_name no)
@@ -14131,7 +14131,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C22369246"
+		(property "JLCPCB Part #" "C25190"
 			(at 86.36 41.91 90)
 			(hide yes)
 			(show_name no)
